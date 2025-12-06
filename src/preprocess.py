@@ -28,7 +28,7 @@ def save_to_csv(df, output_path):
 
 
 if __name__ == "__main__":
-    input_path = "data/full-d/KDDTrain+Multi.arff"
+    input_path = "data/KDDTrain+.arff"
     output_path = "data/KDDTrain+Multi.csv"
     df = load_and_preprocess_arff(input_path)
     df, encoders = encode_features(df)
